@@ -1,0 +1,18 @@
+torch>=2.2
+transformers>=4.40
+datasets>=2.19
+sentencepiece>=0.2.0
+protobuf>=4.25
+sacrebleu>=2.4
+bert-score>=0.3.13      # optional (BERTScore); the project works without it
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3
+tqdm
+nbformat
+jupyter
+pytest
+gradio>=4.40            # bonus app
+python-pptx>=0.6        # slides generator
+accelerate>=0.30
